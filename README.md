@@ -9,8 +9,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Chrome%20AI-Built--in-blue?logo=googlechrome" alt="Chrome AI Badge">
   <img src="https://img.shields.io/badge/License-MIT-green?logo=open-source-initiative" alt="MIT License">
-  <img src="https://img.shields.io/github/stars/your-username/learnmate-ai?style=social" alt="GitHub stars">
-  <img src="https://img.shields.io/github/forks/your-username/learnmate-ai?style=social" alt="GitHub forks">
+  <img src="https://img.shields.io/github/stars/andrewmamus/LearnMateAI?style=social" alt="GitHub stars">
+  <img src="https://img.shields.io/github/forks/andrewmamus/LearnMateAI?style=social" alt="GitHub forks">
 </p>
 
 ---
